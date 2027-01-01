@@ -1,14 +1,92 @@
+
 /* =====================================================================
-   👇 PASTE NEW YOUTUBE LINKS AT THE TOP OF THIS LIST NEXT WEEK 👇
-   - Adding a link here automatically updates BOTH Home.jsx and Media.jsx!
-   - Put the newest YouTube link FIRST (at the top).
-   - The oldest video ('G4E1p_2poO0') stays at the bottom so it shows last.
+   CAMPAIGN VIDEOS
+   - New videos are added at the TOP.
+   - Newest video appears FIRST.
+   - Both Home.jsx and Media.jsx update automatically.
+   - No duplicate video IDs.
+   - The oldest video stays at the bottom.
 ====================================================================== */
+
 export const campaignVideos = [
-  // --- ADD NEXT WEEK'S NEW YOUTUBE VIDEOS RIGHT BELOW THIS LINE ---
+
+  // =========================================================
+  // NEW YOUTUBE SHORTS — ADDED IN YOUR PROVIDED ORDER
+  // =========================================================
+
+  {
+    title: 'Campaign Video Highlight 1',
+    subtitle: 'LATEST CAMPAIGN VIDEO',
+    url: 'https://youtube.com/shorts/-DX-TV9V-OU'
+  },
+  {
+    title: 'Campaign Video Highlight 2',
+    subtitle: 'CAMPAIGN HIGHLIGHT',
+    url: 'https://youtube.com/shorts/yUQSc3JkQOs'
+  },
+  {
+    title: 'Campaign Video Highlight 3',
+    subtitle: 'CAMPAIGN HIGHLIGHT',
+    url: 'https://youtube.com/shorts/bNWwGAkMi0g'
+  },
+  {
+    title: 'Campaign Video Highlight 4',
+    subtitle: 'CAMPAIGN HIGHLIGHT',
+    url: 'https://youtube.com/shorts/gnis-IbDvWk'
+  },
+  {
+    title: 'Campaign Video Highlight 5',
+    subtitle: 'CAMPAIGN HIGHLIGHT',
+    url: 'https://youtube.com/shorts/uzVAhvZ1Z7A'
+  },
+  {
+    title: 'Campaign Video Highlight 6',
+    subtitle: 'CAMPAIGN HIGHLIGHT',
+    url: 'https://youtube.com/shorts/XVmJZUv1y3A'
+  },
+  {
+    title: 'Campaign Video Highlight 7',
+    subtitle: 'CAMPAIGN HIGHLIGHT',
+    url: 'https://youtube.com/shorts/zhRxyZ7iVTg'
+  },
+  {
+    title: 'Campaign Video Highlight 8',
+    subtitle: 'CAMPAIGN HIGHLIGHT',
+    url: 'https://youtube.com/shorts/RhYpfg-UtvY'
+  },
+  {
+    title: 'Campaign Video Highlight 9',
+    subtitle: 'CAMPAIGN HIGHLIGHT',
+    url: 'https://youtube.com/shorts/0Ym2cwg2r_Q'
+  },
+  {
+    title: 'Campaign Video Highlight 10',
+    subtitle: 'CAMPAIGN HIGHLIGHT',
+    url: 'https://youtube.com/shorts/eFpmX2a-FqY'
+  },
+  {
+    title: 'Campaign Video Highlight 11',
+    subtitle: 'CAMPAIGN HIGHLIGHT',
+    url: 'https://youtube.com/shorts/bo4kwdb8OJY'
+  },
+  {
+    title: 'Campaign Video Highlight 12',
+    subtitle: 'CAMPAIGN HIGHLIGHT',
+    url: 'https://youtube.com/shorts/qh5vnKJCh7U'
+  },
+  {
+    title: 'Campaign Video Highlight 13',
+    subtitle: 'CAMPAIGN HIGHLIGHT',
+    url: 'https://youtube.com/shorts/E9YX5VdoAAI'
+  },
+
+  // =========================================================
+  // EXISTING VIDEOS — PRESERVED
+  // =========================================================
+
   {
     title: 'Campaign Trail & Community Engagement',
-    subtitle: 'LATEST CAMPAIGN VIDEO',
+    subtitle: 'CAMPAIGN HIGHLIGHT',
     url: 'https://youtu.be/aK3GqLe9hzQ'
   },
   {
@@ -31,10 +109,15 @@ export const campaignVideos = [
     subtitle: 'CAMPAIGN HIGHLIGHT',
     url: 'https://youtube.com/shorts/46ZJLNzLlSk'
   },
-  // --- OLDEST VIDEO (STAYS LAST AT THE BOTTOM) ---
+
+  // =========================================================
+  // OLDEST VIDEO — KEEP LAST
+  // =========================================================
+
   {
     title: 'The People Have Decided',
     subtitle: 'CAMPAIGN ARCHIVE',
     url: 'https://www.youtube.com/watch?v=G4E1p_2poO0'
   }
+
 ];

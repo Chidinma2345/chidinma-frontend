@@ -1,25 +1,63 @@
+
 /* =====================================================================
-   👇 ADD NEW CAMPAIGN PHOTOS AT THE TOP OF THIS LIST 👇
-   - Place the image file in your `public/` folder first (e.g., `public/rally1.jpg`).
-   - Put the newest photo FIRST (at the top of the list).
-   - Both "All Media" and "Photo Gallery" will update automatically.
+   CAMPAIGN PHOTOS
+   - Newest photo appears FIRST.
+   - Both All Media and Photo Gallery update automatically.
+   - All image files must be inside the public/ folder.
 ====================================================================== */
+
 export const campaignPhotos = [
-  // --- ADD NEW CAMPAIGN PHOTOS RIGHT BELOW THIS LINE ---
-  
+
+  // =========================================================
+  // NEW YEAR 2027 — LATEST PHOTO
+  // =========================================================
+
   {
-    src: '/balot-paper1.png',
-    title: 'Together We Can Build Campaign Banner',
+    src: '/new-year-wish.png',
+    title: 'New Year Wishes 2027',
+    badge: 'NEW YEAR 2027'
+  },
+
+  // =========================================================
+  // OTHER NEW PHOTOS — IN YOUR PROVIDED ORDER
+  // =========================================================
+
+  {
+    src: '/ballot-paper1.png',
+    title: 'Campaign Ballot Paper',
     badge: 'The Credible Alternative'
   },
   {
-    
+    src: '/1chidinma-white-top.png',
+    title: 'Hon. Chidinma in White Top',
+    badge: 'Community Engagement'
+  },
+  {
+    src: '/christmas-wish.jpeg',
+    title: 'Christmas Wishes',
+    badge: 'Seasonal Greetings'
+  },
+  {
+    src: '/new-month-wish.jpeg',
+    title: 'New Month Wishes',
+    badge: 'Seasonal Greetings'
+  },
+  {
+    src: '/trad.png',
+    title: 'Hon. Chidinma in Traditional Attire',
+    badge: 'Official Gallery'
+  },
+
+  // =========================================================
+  // EXISTING PHOTOS — PRESERVED
+  // =========================================================
+
+  {
     src: '/pvc.jpg',
     title: 'Hon. Chidinma Nwamaka Chukwuma Official Poster',
     badge: 'The Credible Alternative'
   },
   {
-    
     src: '/hon-chidinma1.jpeg',
     title: 'Hon. Chidinma Nwamaka Chukwuma Official Poster',
     badge: 'The Credible Alternative'
@@ -49,4 +87,5 @@ export const campaignPhotos = [
     title: 'Hon. Chidinma with the Party Flag',
     badge: 'The Credible Alternative'
   }
+
 ];

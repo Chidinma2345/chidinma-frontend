@@ -93,7 +93,6 @@ const ContactUs = () => {
                   </Typography>
                 </Box>
               </Box>
-
               <Typography variant="subtitle1" className="social-section-title">
                 Connect Across Digital Platforms
               </Typography>
@@ -116,7 +115,7 @@ const ContactUs = () => {
                 </IconButton>
                 <IconButton
                   component="a"
-                  href="https://www.instagram.com/honchidinmanwamakachukwuma?igsi=MW5xbDJ6dnhodHJ6cQ=="
+                  href="https://www.instagram.com/chidinmachukwumaofficial?igsi=MW5xbDJ6dnhodHJ6cQ%3D%3D"
                   target="_blank"
                   className="social-btn instagram"
                 >
@@ -124,7 +123,7 @@ const ContactUs = () => {
                 </IconButton>
                 <IconButton
                   component="a"
-                  href="https://x.com/HonChidinmaNC"
+                  href="https://x.com/Chidinmaofficl"
                   target="_blank"
                   className="social-btn twitter"
                 >
@@ -132,7 +131,7 @@ const ContactUs = () => {
                 </IconButton>
                 <IconButton
                   component="a"
-                  href="https://www.youtube.com/@HonchidinmanwamakaChukwumaTV"
+                  href="https://www.youtube.com/@chidinmachukwumaofficial"
                   target="_blank"
                   className="social-btn youtube"
                 >
